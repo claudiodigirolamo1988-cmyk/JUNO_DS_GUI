@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env
+.venv
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Anaconda
+*.conda
+*.lock
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
